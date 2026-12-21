@@ -178,9 +178,9 @@ Publish a GitHub release with a version tag such as `v1.0.0`. The workflow `.git
 
 | File | Platform | Built with |
 |:--|:--|:--|
-| `Sonarix-Setup.exe` | Windows installer | PyInstaller + Inno Setup |
+| `Sonarix-Windows.exe` | Windows installer | PyInstaller + Inno Setup |
 | `Sonarix-Portable.zip` | Windows, no installation | PyInstaller |
-| `Sonarix.apk` | Android 8.0+ | Gradle |
+| `Sonarix-Android.apk` | Android 8.0+ | Gradle |
 
 The release tag becomes the app version, which the in-app updater uses to detect new releases. You can also run the workflow manually from the **Actions** tab; the files are then kept as workflow artifacts.
 
