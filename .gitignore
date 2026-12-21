@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+PC/build/
+PC/dist/
+PC/installer_output/
+PC/platform-tools/
+PC/sonarix_error.log
+PC/pt.zip
+
+# Android
+Android/.tools/
+Android/.gradle/
+Android/build/
+Android/app/build/
+Android/local.properties
+Android/Sonarix.apk
+*.apk
+!Android/app/sonarix.keystore
+
+# Misc
+.idea/
+.vscode/
+*.log
