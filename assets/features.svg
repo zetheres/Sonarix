@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">
+<defs>
+<linearGradient id="c0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+<linearGradient id="c1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C084FC"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<linearGradient id="c2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#6366F1"/></linearGradient>
+<linearGradient id="c3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F87171"/><stop offset="1" stop-color="#EF4444"/></linearGradient>
+<linearGradient id="c4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<linearGradient id="c5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#10B981"/></linearGradient>
+<linearGradient id="c6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#14B8A6"/></linearGradient>
+<linearGradient id="c7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F472B6"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+<linearGradient id="c8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FB923C"/><stop offset="1" stop-color="#F97316"/></linearGradient>
+</defs>
+<g transform="translate(0 0)">
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#0F1A2E" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5"/>
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#22D3EE" fill-opacity="0.06"/>
+<rect x="18" y="18" width="46" height="46" rx="14" fill="url(#c0)"/>
+<g transform="translate(41 41)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-7-3h4l5-4v14l-5-4h-4z" fill="#fff" stroke="none"/><path d="M6-4a5 5 0 0 1 0 8M9-7a9 9 0 0 1 0 14"/></g>
+<text x="78" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#22D3EE">PC to phone</text>
+<text x="20" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">Everything you hear on the PC</text>
+<text x="20" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">plays on the phone, low delay.</text>
+</g>
+<g transform="translate(304 0)">
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#0F1A2E" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.5"/>
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#C084FC" fill-opacity="0.06"/>
+<rect x="18" y="18" width="46" height="46" rx="14" fill="url(#c1)"/>
+<g transform="translate(41 41)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-3.5" y="-9" width="7" height="12" rx="3.5"/><path d="M-7 0a7 7 0 0 0 14 0M0 7v4"/></g>
+<text x="78" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#C084FC">Phone mic to PC</text>
+<text x="20" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">Use the phone as a PC mic</text>
+<text x="20" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">with free VB-Cable.</text>
+</g>
+<g transform="translate(608 0)">
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#0F1A2E" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.5"/>
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#60A5FA" fill-opacity="0.06"/>
+<rect x="18" y="18" width="46" height="46" rx="14" fill="url(#c2)"/>
+<g transform="translate(41 41)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-9-2a13 13 0 0 1 18 0M-6 2a8 8 0 0 1 12 0"/><circle cx="0" cy="7" r="1.6" fill="#fff"/></g>
+<text x="78" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#60A5FA">Wi-Fi or USB</text>
+<text x="20" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">USB works through adb reverse,</text>
+<text x="20" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">nothing to set up.</text>
+</g>
+<g transform="translate(0 134)">
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#0F1A2E" stroke="#F87171" stroke-opacity="0.45" stroke-width="1.5"/>
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#F87171" fill-opacity="0.06"/>
+<rect x="18" y="18" width="46" height="46" rx="14" fill="url(#c3)"/>
+<g transform="translate(41 41)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-8-3h4l5-4v14l-5-4h-4z" fill="#fff" stroke="none"/><path d="M5-3l6 6M11-3l-6 6"/></g>
+<text x="78" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F87171">Mute PC sound</text>
+<text x="20" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">PC stays silent while the</text>
+<text x="20" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">phone is connected.</text>
+</g>
+<g transform="translate(304 134)">
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#0F1A2E" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.5"/>
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#FBBF24" fill-opacity="0.06"/>
+<rect x="18" y="18" width="46" height="46" rx="14" fill="url(#c4)"/>
+<g transform="translate(41 41)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-6" y="-1" width="12" height="9" rx="2"/><path d="M-3.5-1v-3a3.5 3.5 0 0 1 7 0v3"/></g>
+<text x="78" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FBBF24">Password login</text>
+<text x="20" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">Random password per PC. Type</text>
+<text x="20" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">it once, phone remembers it.</text>
+</g>
+<g transform="translate(608 134)">
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#0F1A2E" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.5"/>
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#34D399" fill-opacity="0.06"/>
+<rect x="18" y="18" width="46" height="46" rx="14" fill="url(#c5)"/>
+<g transform="translate(41 41)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="-2" cy="-2" r="6"/><path d="M3 3l6 6"/></g>
+<text x="78" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#34D399">Find PC</text>
+<text x="20" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">The phone finds your PC on</text>
+<text x="20" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">the network by itself.</text>
+</g>
+<g transform="translate(0 268)">
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#0F1A2E" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.5"/>
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#2DD4BF" fill-opacity="0.06"/>
+<rect x="18" y="18" width="46" height="46" rx="14" fill="url(#c6)"/>
+<g transform="translate(41 41)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 8V0M-3 8V-6M2 8V-2M7 8V-9"/></g>
+<text x="78" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#2DD4BF">Live stats</text>
+<text x="20" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">Latency, ping, buffers, bitrate,</text>
+<text x="20" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">dropped packets, meters.</text>
+</g>
+<g transform="translate(304 268)">
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#0F1A2E" stroke="#F472B6" stroke-opacity="0.45" stroke-width="1.5"/>
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#F472B6" fill-opacity="0.06"/>
+<rect x="18" y="18" width="46" height="46" rx="14" fill="url(#c7)"/>
+<g transform="translate(41 41)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-9-5h18M-9 1h18M-9 7h18"/><circle cx="-4" cy="-5" r="2" fill="#fff"/><circle cx="4" cy="1" r="2" fill="#fff"/><circle cx="-2" cy="7" r="2" fill="#fff"/></g>
+<text x="78" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F472B6">Quality presets</text>
+<text x="20" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">Studio, Balanced or Saver with</text>
+<text x="20" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">matching buffers.</text>
+</g>
+<g transform="translate(608 268)">
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#0F1A2E" stroke="#FB923C" stroke-opacity="0.45" stroke-width="1.5"/>
+<rect x="0" y="0" width="292" height="122" rx="18" fill="#FB923C" fill-opacity="0.06"/>
+<rect x="18" y="18" width="46" height="46" rx="14" fill="url(#c8)"/>
+<g transform="translate(41 41)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8-3a8 8 0 1 0 1 6"/><path d="M9-9v6h-6"/></g>
+<text x="78" y="48" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FB923C">In-app updates</text>
+<text x="20" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">Both apps update from GitHub</text>
+<text x="20" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D4EA">releases with one tap.</text>
+</g>
+</svg>
