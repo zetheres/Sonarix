@@ -14,9 +14,9 @@ Wireless audio bridge for Windows and Android, over Wi-Fi or USB.
 
 <br>
 
-<a href="https://github.com/zetheres/Sonarix/releases/latest/download/Sonarix-Setup.exe"><img src="assets/download-windows.svg" height="72" alt="Download for Windows"></a>
+<a href="https://github.com/zetheres/Sonarix/releases/latest/download/Sonarix-Windows.exe"><img src="assets/download-windows.svg" height="72" alt="Download for Windows"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/zetheres/Sonarix/releases/latest/download/Sonarix.apk"><img src="assets/download-android.svg" height="72" alt="Download for Android"></a>
+<a href="https://github.com/zetheres/Sonarix/releases/latest/download/Sonarix-Android.apk"><img src="assets/download-android.svg" height="72" alt="Download for Android"></a>
 
 <sub>Windows 10 / 11 (64-bit) &middot; Android 8.0+ &middot; <a href="https://github.com/zetheres/Sonarix/releases/latest">All files</a></sub>
 
