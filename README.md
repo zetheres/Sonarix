@@ -1,59 +1,103 @@
+<div align="center">
+
+<img src="assets/logo.png" width="128" alt="Sonarix logo">
+
 # Sonarix
 
-Stream your Windows PC sound to your Android phone, and your phone microphone to the PC.
-Over **Wi-Fi or USB**, with a dark modern app on both sides.
+**Your PC sound on your phone, your phone mic on your PC.**<br>
+Wireless audio bridge for Windows and Android, over Wi-Fi or USB.
 
-- **PC to phone:** whatever plays on the PC is heard on the phone, with low delay.
-- **Phone mic to PC:** use the phone as a PC microphone (with the free [VB-Cable](https://vb-audio.com/Cable/) as a virtual mic).
-- **Wi-Fi or USB:** USB uses `adb reverse`, nothing to configure.
-- **Password:** every PC gets its own random password on first start. Type it once in the phone app; it is remembered.
-- **Mute PC sound:** the PC speakers stay silent while the phone is connected (one switch, on the PC and on the phone). If the phone disconnects, the PC pauses the music first and only then gets its sound back.
-- **Live stats:** latency, ping, buffers, bitrate, dropped packets, level meters.
-- **Settings in the phone app:** quality (Studio / Balanced / Saver), jitter buffer, output buffer, volume.
-- **Updates:** both apps check GitHub releases when they start and can update themselves with one tap.
+[![Latest release](https://img.shields.io/github/v/release/zetheres/Sonarix?style=flat-square&color=22d3ee)](https://github.com/zetheres/Sonarix/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/zetheres/Sonarix/total?style=flat-square&color=2fa36b)](https://github.com/zetheres/Sonarix/releases)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%2B%20Android%208-0e1014?style=flat-square)
+[![License](https://img.shields.io/badge/license-MIT-8b93a7?style=flat-square)](LICENSE)
 
-## Download
+<br>
 
-Go to the [latest release](../../releases/latest):
+<a href="https://github.com/zetheres/Sonarix/releases/latest/download/Sonarix-Setup.exe"><img src="assets/download-windows.svg" height="72" alt="Download for Windows"></a>
+&nbsp;&nbsp;
+<a href="https://github.com/zetheres/Sonarix/releases/latest/download/Sonarix.apk"><img src="assets/download-android.svg" height="72" alt="Download for Android"></a>
 
-| File | For |
-|---|---|
-| `Sonarix-Setup.exe` | Windows installer (recommended) |
-| `Sonarix-Portable.zip` | Windows, no installation |
-| `Sonarix.apk` | Android 8.0+ |
+<sub>Windows 10 / 11 (64-bit) &middot; Android 8.0+ &middot; <a href="https://github.com/zetheres/Sonarix/releases/latest">All files</a> (portable zip too)</sub>
+
+[Features](#features) &nbsp;&bull;&nbsp; [Quick start](#quick-start) &nbsp;&bull;&nbsp; [Settings](#phone-settings) &nbsp;&bull;&nbsp; [Build](#build-from-source) &nbsp;&bull;&nbsp; [License](#credits--license)
+
+</div>
+
+---
+
+## Features
+
+> [!NOTE]
+> **Audio**
+> - **PC to phone:** whatever plays on the PC is heard on the phone, with low delay
+> - **Phone mic to PC:** use the phone as a PC microphone (with the free [VB-Cable](https://vb-audio.com/Cable/) as a virtual mic)
+> - **Wi-Fi or USB:** USB uses `adb reverse`, nothing to configure
+> - **Mute PC sound:** the PC stays silent while the phone is connected
+
+> [!NOTE]
+> **Safe and simple**
+> - **Password:** every PC gets its own random password on first start. Type it once in the phone app, it is remembered
+> - **Find PC:** the phone finds your PC on the network by itself
+> - **Live stats:** latency, ping, buffers, bitrate, dropped packets and level meters
+> - **In-app updates:** both apps check GitHub releases and update with one tap
 
 ## Quick start
 
-1. Install **Sonarix** on the PC and open it. A window shows the PC password (also in *Setup*).
-2. Install **Sonarix.apk** on the phone (allow "install unknown apps" once).
-3. Same Wi-Fi: open the phone app, tap **Find PC**, pick your PC, tap **Connect**, type the password once.
-   USB: turn on USB debugging on the phone, plug it in, switch on **USB mode** in the PC app, choose **USB** in the phone app.
+> [!IMPORTANT]
+> 1. **Install** Sonarix on the PC with the Windows button above and open it. A window shows your PC password (also in *Setup*).
+> 2. **Install** the Android app with the Android button above (allow "install unknown apps" once).
+> 3. **Same Wi-Fi:** open the phone app, tap **Find PC**, pick your PC, tap **Connect** and type the password once.
+> 4. **USB instead:** turn on USB debugging on the phone, plug it in, switch on **USB mode** in the PC app and choose **USB** in the phone app.
 
-The password stays the same until Sonarix is uninstalled from the PC. A reinstall creates a new one.
+> [!TIP]
+> The password stays the same until Sonarix is uninstalled from the PC. A reinstall creates a new one.
 
-## Build it yourself
+> [!WARNING]
+> The apps are not code-signed, so Windows SmartScreen may show a warning. Click **More info → Run anyway**.
 
-**Everything automatically:** create a release on GitHub (tag like `v1.0.0`). The workflow in `.github/workflows/release.yml`
-builds the installer, the portable zip and the APK and attaches them to the release.
+**You need:** Windows 10 or 11 (64-bit) and an Android 8.0+ phone on the same Wi-Fi (or a USB data cable).
 
-**PC from source (Windows):** double-click `PC/start.bat` (installs Python packages on first run).
+## Phone settings
 
-**APK locally (no Android Studio):** double-click `Android/build.bat`. It downloads JDK 17, the Android SDK and Gradle on the
-first run and writes `Android/Sonarix.apk`.
+> [!TIP]
+> - **Quality:** Studio, Balanced or Saver
+> - **Jitter buffer** and **output buffer:** more buffer means fewer clicks, less buffer means lower delay
+> - **Volume** of the stream
+
+## Build from source
+
+> [!TIP]
+> **Everything automatically:** publish a release on GitHub (tag like `v1.0.0`). The workflow in `.github/workflows/release.yml` builds `Sonarix-Setup.exe`, `Sonarix-Portable.zip` and `Sonarix.apk` and attaches them to the release.
+>
+> **PC from source:** double-click `PC/start.bat` (installs the Python packages on first run).
+>
+> **APK on your PC:** double-click `Android/build.bat` (downloads JDK, Android SDK and Gradle on the first run).
 
 ## How it works
 
-One TCP connection carries everything (same for Wi-Fi and USB):
-`[type:1][length:4][payload]`. Audio is raw 16-bit PCM (10 ms frames), so there is nothing to install and no codec delay.
-Login: the password is stretched with PBKDF2 (100k rounds); both sides prove they know it with HMAC, the password itself never
-travels. After 5 wrong tries an address is blocked for a minute.
+> [!IMPORTANT]
+> 1. **One connection:** a single TCP connection carries everything, `[type][length][payload]`, the same for Wi-Fi and USB.
+> 2. **Audio:** raw 16-bit PCM in 10 ms frames, so there is no codec delay and nothing extra to install.
+> 3. **Login:** the password is stretched with PBKDF2 and both sides prove they know it with HMAC. The password itself never travels. After 5 wrong tries an address is blocked for a minute.
+> 4. **PC side:** WASAPI loopback capture (Python). **Phone side:** Kotlin, native Android audio.
 
-## Notes
+## Credits & license
 
-- The Android release is signed with the key in `Android/app/sonarix.keystore` so updates install over older versions.
-  If you fork the project, create your own key (see `Android/app/build.gradle.kts`).
-- The update checker reads releases of `zetheres/Sonarix`. Forks: change `GITHUB_REPO` in `PC/sonarix_server.py` and `REPO` in
-  `Android/app/src/main/java/com/sonarix/app/Updater.kt`.
-- The installer opens TCP 48000 and UDP 48001 in the Windows Firewall.
+> [!NOTE]
+> - **Sonarix** is released under the [MIT License](LICENSE).
+> - The installer opens TCP 48000 and UDP 48001 in the Windows Firewall.
+> - The update checker reads the releases of `zetheres/Sonarix`.
 
-Made by **Zetheres Maverick**: [GitHub](https://github.com/zetheres) · [Telegram](https://t.me/Zetheres). MIT License.
+---
+
+<div align="center">
+
+### Developed by Zetheres Maverick
+
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Zetheres)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zetheres)
+
+<sub>If you like Sonarix, give it a ⭐ on GitHub.</sub>
+
+</div>
