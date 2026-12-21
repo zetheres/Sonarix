@@ -147,42 +147,23 @@ Turn on **Mute PC sound** in the PC app (*Setup*). The PC speakers go silent whi
 ## 🔨 Build from source
 
 > [!TIP]
-> Only want to use Sonarix? Download it from the buttons at the top. This part is for developers.
+> **Run the PC app with Python**
+> ```powershell
+> git clone https://github.com/zetheres/Sonarix.git
+> cd Sonarix\PC
+> python -m pip install -r requirements.txt
+> python sonarix_server.py
+> ```
+> Or just double-click `PC\start.bat`. It creates a virtual environment, installs the packages and starts Sonarix.
 
-### Requirements
+> [!NOTE]
+> **Build the Android APK**
+> - **On your PC:** double-click `Android\build.bat`. The first run downloads JDK 17, the Android SDK and Gradle, then writes `Android/Sonarix.apk`.
+> - **With Android Studio:** open the `Android` folder and run the `app` module.
 
-| Part | Needs |
-|:--|:--|
-| **PC app** | Windows 10 / 11, Python 3.10 - 3.13 |
-| **Android app** | JDK 17, Android SDK 34, Gradle 8.7 (the build script installs them for you) |
+**You need:** Python 3.10 - 3.13 for the PC app. JDK 17, Android SDK 34 and Gradle 8.7 for the APK (the build script installs them).
 
-### Run the PC app
-
-```bat
-PC\start.bat
-```
-
-Creates a virtual environment, installs the dependencies from `PC/requirements.txt` on first run and starts Sonarix.
-
-### Build the Android APK
-
-```bat
-Android\build.bat
-```
-
-Downloads JDK, Android SDK and Gradle on the first run and writes `Android/Sonarix.apk`.
-
-### Automated releases (GitHub Actions)
-
-Publish a GitHub release with a version tag such as `v1.0.0`. The workflow `.github/workflows/release.yml` then builds and attaches:
-
-| File | Platform | Built with |
-|:--|:--|:--|
-| `Sonarix-Windows.exe` | Windows installer | PyInstaller + Inno Setup |
-| `Sonarix-Portable.zip` | Windows, no installation | PyInstaller |
-| `Sonarix-Android.apk` | Android 8.0+ | Gradle |
-
-The release tag becomes the app version, which the in-app updater uses to detect new releases. You can also run the workflow manually from the **Actions** tab; the files are then kept as workflow artifacts.
+---
 
 ## 📄 License
 
